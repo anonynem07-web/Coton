@@ -122,7 +122,7 @@ if(o("couronne"))s+=`<path d="M60 86q40-24 80 0" fill="none" stroke="#a8bda7" st
 if(o("lunettes"))s+=`<g fill="none" stroke="#4b4148" stroke-width="2.5"><circle cx="82" cy="110" r="13"/><circle cx="118" cy="110" r="13"/><path d="M95 110h10"/></g>`;
 if(o("noeud"))s+=`<g fill="#e58fa0" stroke="#c9707f" stroke-width="1.5"><path d="M138 68l-18-10v20z"/><path d="M138 68l18-10v20z"/><circle cx="138" cy="68" r="5"/></g>`;
 wb.slice(0,3).forEach((id,i)=>{const b=BG.find(x=>x[0]==id);if(b)s+=`<text x="${78+i*22}" y="190" font-size="20" text-anchor="middle">${b[1]}</text>`});return s+"</svg>"}
-function vB(){const e=earned(),b=bs();return`<section class="card"><i class="st">🥕</i>${bunny(S.worn,S.wb.filter(x=>e.includes(x)))}<p style="text-align:center;margin:8px 0 0">Série : <b>${b.cur}</b> jour${b.cur>1?"s":""} · record <b>${b.best}</b> · 🪙 <b>${coins()}</b></p><p class="mut" style="text-align:center;margin:2px">1 pièce pour 10 minutes d’étude · −1 pièce pour 10 minutes de pause (hors pomodoro) · badges à choisir dans Objectifs</p></section>
+function vB(){const e=earned(),b=bs();return`<section class="card"><i class="st">🥕</i>${bunny(S.worn,S.wb.filter(x=>e.includes(x)))}<p style="text-align:center;margin:8px 0 0">Série : <b>${b.cur}</b> jour${b.cur>1?"s":""} · record <b>${b.best}</b> · 🪙 <b>${coins()}</b></p><p class="mut" style="text-align:center;margin:2px"></p></section>
 <section class="card"><i class="st">🛍️</i><h3>Boutique</h3><div class="grid">${IT.map(i=>{const ow=S.own.includes(i[0]),on=S.worn.includes(i[0]);return`<button class="tile ${on?"on":""}" data-a="shop" data-v="${i[0]}"><b>${i[1]}</b>${i[2]}<br><small class="mut">${ow?on?"Porté · retirer":"Porter":i[3]+" 🪙"}</small></button>`}).join("")}</div></section>
 `}
 /* goals */
